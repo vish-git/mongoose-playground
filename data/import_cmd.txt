@@ -1,0 +1,5 @@
+mongoimport \
+  --db sample_restaurants \
+  --collection restaurants \
+  --file restaurants.json \
+  --jsonArray
